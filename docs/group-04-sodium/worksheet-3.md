@@ -19,6 +19,12 @@ Your diagram should include:
 
 
 ### 2. Explain Your Class Diagram
+| No.| Class | What does it represent? | Why is it needed? |
+|:---:|---|---|
+| 1 |Student |If a student loses or breaks something  in the laboratory then they must complete an accident report and provide a new item.|It is important that it can be established who reported and replaced an item. Students should be able to ‘report’ and replace an item.|
+| 2 |Incident Report |A document that contains the details about the incident, like what happened, where, what, when, who was involved and its current status.|All relevant information  and progress must be documented and recorded during the evalua, sign off and re-submission phases. |
+| 3 |Teacher |A school staff member assigned to review, evaluate, and approve submitted reports.|It represents the auth figure responsible for verifying  the report and giving official approval of feedback.|
+| 4 |LabRegistrar|The school personnel in charge of managing, processing, etc. of all approved incident reports.|It handles the administrative  side like receiving approved reports, storing them, and managing the official records. |
 
 #### A. Explain Your Classes
 
