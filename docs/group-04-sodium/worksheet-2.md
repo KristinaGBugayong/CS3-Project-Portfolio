@@ -142,10 +142,10 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
+| 1 |Student |Association |Incident Report | A student creates and submits a report regarding damaged/lost items. |
+| 2 |Lab Registrar |Association |Incident Report|The lab registrar will receive, review and control the status of the incident report|
+| 3 |Teacher|Association |Incident Report|The Incident report is reviewed by a teacher to give proper approval.|
+| 4 |Incident Report |Association |Incident Report and Lab Registrar|The Incident Report provides the lab registrar with the exact details needed to give replacement instructions.|
 | 5 | | | | |
 | 6 | | | | |
 
